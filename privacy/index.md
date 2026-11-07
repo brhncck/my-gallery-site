@@ -8,7 +8,7 @@ title: Gizlilik Politikası · Privacy Policy
 
 # Gallery AI Gizlilik Politikası
 
-Son güncelleme: 24 Ekim 2026
+Son güncelleme: 7 Kasım 2026
 
 Gallery AI, aradığın şeyi anlatarak fotoğraf ve videolarını bulmanı sağlayan bir galeri uygulamasıdır. Bunların hepsini telefonunda yapar. Fotoğrafların, videoların, aramaların ve uygulamanın bunlardan çıkardığı her şey telefonunda kalır. Geliştirici hiçbir veri toplamaz ve seni izlemez. Reklam izlemeyi seçersen reklam, aşağıda anlatıldığı gibi Google'dan gelir.
 
@@ -35,7 +35,7 @@ Gallery AI, aradığın şeyi anlatarak fotoğraf ve videolarını bulmanı sağ
 
 ## İnternete ne gider?
 
-- **Modeller, bir kez.** Kurulumdan sonra uygulama, arama ve yazı okuma modellerini Hugging Face'ten (huggingface.co ve içerik dağıtım ağı) bir kez indirir. Toplam boyut yaklaşık 170 MB'tır.
+- **Modeller, bir kez.** Kurulumdan sonra uygulama, arama ve yazı okuma modellerini Hugging Face'ten (huggingface.co ve içerik dağıtım ağı) bir kez indirir. Toplam boyut yaklaşık 530 MB'tır.
   - Varsayılan olarak bu yalnızca Wi-Fi'de olur. Mobil veride yalnızca sen onaylarsan olur.
   - Bu isteklerde seninle ya da fotoğraflarınla ilgili hiçbir bilgi yoktur. Her web sitesinde olduğu gibi Hugging Face, telefonunun IP adresini ve hangi dosyaların istendiğini görür. Bunun için [Hugging Face'in gizlilik politikası](https://huggingface.co/privacy) geçerlidir.
 - **Reklam, yalnızca izlemeyi seçersen.** Üç ücretsiz aramadan sonra her yeni arama için kısa bir reklam izleyebilir ya da Premium'a geçebilirsin.
@@ -82,7 +82,7 @@ destekgalleryAI@outlook.com
 
 # Gallery AI Privacy Policy
 
-Last updated: 24 October 2026
+Last updated: 7 November 2026
 
 Gallery AI is a photo and video gallery that lets you search your library by describing what you are looking for. It does all of this on your phone. Your photos, your videos, your searches, and everything the app learns from them stay on your phone. The developer collects nothing and tracks no one. If you choose to watch an ad, it comes from Google, as described below.
 
@@ -109,7 +109,7 @@ Gallery AI is a photo and video gallery that lets you search your library by des
 
 ## What goes over the internet
 
-- **The models, once.** After setup, the app downloads its search and text-reading models once, about 170 MB in total, from Hugging Face (huggingface.co and its content delivery network).
+- **The models, once.** After setup, the app downloads its search and text-reading models once, about 530 MB in total, from Hugging Face (huggingface.co and its content delivery network).
   - By default this happens only on Wi-Fi. On mobile data, it happens only if you agree.
   - The requests contain nothing about you or your photos. Like any website, Hugging Face receives your phone's IP address and sees which files were requested. [Hugging Face's privacy policy](https://huggingface.co/privacy) applies to that.
 - **Ads, only if you choose to watch one.** After three free searches, you can watch a short ad for each new search, or take Premium.
